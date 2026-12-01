@@ -50,7 +50,7 @@ Estimador de precio de vivienda servido como una sola app: Django presenta el fo
 | Clasificador Random Forest | Streamlit Community Cloud | [randomforestweb.streamlit.app](https://randomforestweb.streamlit.app/) |
 | Estimador de vivienda | Railway | [machinelearningapp.up.railway.app](https://machinelearningapp.up.railway.app/) |
 | API de predicción | Railway | [FastAPI `/docs`](https://machinelearningapp.up.railway.app/docs) |
-
+| computer Vision | Vercel | [React - computer-vision](https://machine-learning-kykly6ect-thomascanozapata571-5950.vercel.app/)
 ## Ejecutar Random Forest localmente
 
 Desde la raíz del repositorio, en PowerShell:
