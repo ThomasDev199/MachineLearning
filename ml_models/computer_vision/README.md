@@ -2,6 +2,12 @@
 
 Interfaz React para detectar rostros en imágenes y en video en vivo, usando un backend HTTP.
 
+## Desplegar el backend en Render
+
+El archivo `render.yaml` de la raÃ­z del repositorio configura el servicio. Sube el repositorio a GitHub y, en Render, selecciona **New + > Blueprint**, conecta el repositorio y confirma la creaciÃ³n de `vision-studio-api`. Render instalarÃ¡ las dependencias desde `backend/requirements.txt` y arrancarÃ¡ FastAPI con Uvicorn. La API usa `haarcascade_frontalface_default.xml` incluido en este proyecto.
+
+Al terminar, abre `https://TU-SERVICIO.onrender.com/health`; debe responder con `{"status":"ok","model":"Haar cascade"}`. Guarda esa URL para configurar `VITE_API_BASE_URL` en Vercel. Cuando tengas el dominio de Vercel, agrega el origen completo (por ejemplo, `https://vision-studio.vercel.app`) a `CORS_ALLOWED_ORIGINS` en Render, separado por coma de los otros orÃ­genes. Los cambios de variables requieren un nuevo despliegue.
+
 ## Iniciar el backend
 
 En una terminal de PowerShell:
